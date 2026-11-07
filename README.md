@@ -47,3 +47,6 @@ File creation options
 ## Notes
 This was the first actually useful web based tool i created (even if it is a Streamlit project and not an actual website).
 For now, there is an upload limit because my computer has vary low storage. You can overwright it by adding `--server.maxUploadSize [MB]` to the run.sh file.
+
+## Acknowledgments
+Everything listed in `requirements.txt`
